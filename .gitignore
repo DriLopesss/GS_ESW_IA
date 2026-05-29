@@ -1,0 +1,5 @@
+__pycache__/
+.streamlit/
+.env
+models/best_model.joblib
+models/model_name.txt

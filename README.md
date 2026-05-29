@@ -140,7 +140,7 @@ Este comando criará automaticamente as pastas de saída, lerá os dados (reais 
 
 python pipeline.py
 
-4. Inicializar a Aplicação Streamlit
+### 4. Inicializar a Aplicação Streamlit
 Após a finalização do pipeline de treinamento e salvamento dos artefatos nas pastas models/ e images/, inicialize o servidor do dashboard visual:
 
 python -m streamlit run app.py
