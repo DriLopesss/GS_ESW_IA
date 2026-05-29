@@ -1,0 +1,17 @@
+latitude
+longitude
+bright_ti4
+bright_ti5
+bright_diff
+frp_log
+scan
+track
+temperature_c
+humidity_pct
+wind_speed_ms
+precipitation_mm
+confidence_num
+is_dry_season
+is_day
+month
+hour
