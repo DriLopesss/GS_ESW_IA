@@ -1,4 +1,4 @@
-# 🛰️ SatFire Monitor — Sistema Inteligente de Monitoramento e Predição de Queimadas
+#  SatFire Monitor — Sistema Inteligente de Monitoramento e Predição de Queimadas
 
 ### FIAP · Engenharia de Software · 7º Semestre
 **Disciplina:** Generative AI For Engineering (GAIE)  
@@ -6,7 +6,7 @@
 
 ---
 
-## 📋 Integrantes do Grupo
+##  Integrantes do Grupo
 * **Adriano Lopes** - RM [98574]
 * **Henrique de Brito** - RM [98831]
 * **Rodrigo Fernandes Serafim** - RM [550816]
